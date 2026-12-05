@@ -1,0 +1,1924 @@
+{
+    "states": [
+        {"name": "data-studeo-loading", "description": "Present while an action is in progress."},
+        {"name": "data-studeo-disabled", "description": "Present while the component is switched off."},
+        {"name": "data-studeo-invalid", "description": "Present while the value of the component is refused."},
+        {"name": "data-studeo-readonly", "description": "Present while the value can be read and selected but not changed."},
+        {"name": "data-studeo-checked", "description": "Present while a choice is on."},
+        {"name": "data-studeo-indeterminate", "description": "Present while a choice is neither on nor off."},
+        {"name": "data-studeo-selected", "description": "Present while an item is picked from a set."},
+        {"name": "data-studeo-open", "description": "Present while a component that can unfold is unfolded."},
+        {"name": "data-studeo-current", "description": "Present on the item that stands for the place the user is in."},
+        {"name": "data-studeo-dragging", "description": "Present while files are being dragged over the component."}
+    ],
+    "icons": [
+        {"name": "check", "description": "A tick, for success and for a choice that is on."},
+        {"name": "chevron-down", "description": "A downward chevron, for a descending order and for something that unfolds."},
+        {"name": "chevron-up", "description": "An upward chevron, for an ascending order."},
+        {"name": "close", "description": "A cross, for dismissing and clearing."},
+        {"name": "eye", "description": "An open eye, for showing a hidden value."},
+        {"name": "eye-off", "description": "A struck-through eye, for hiding a shown value."},
+        {"name": "info", "description": "A circled letter i, for information."},
+        {"name": "minus", "description": "A dash, for a choice that is neither on nor off."},
+        {"name": "plus", "description": "A cross of two bars, for adding and for making larger."},
+        {"name": "search", "description": "A magnifying glass, for searching."},
+        {"name": "upload", "description": "An arrow that points up from a tray, for sending files."},
+        {"name": "warning", "description": "A triangle with an exclamation mark, for a warning or an error."}
+    ],
+    "messages": [
+        {"key": "alert.dismiss", "text": "Dismiss", "description": "The accessible name of the button that dismisses an alert."},
+        {"key": "data-table.search", "text": "Search", "description": "The accessible name of the search field of a data table."},
+        {"key": "pagination.per-page", "text": "Rows per page", "description": "The accessible name of the control that chooses how many rows a page holds."},
+        {"key": "pagination.pagination", "text": "Pages", "description": "The accessible name of the group of paging controls."},
+        {"key": "data-table.empty", "text": "No results.", "description": "The message that stands in the place of the table when the list has no rows and the author gives none."},
+        {"key": "pagination.summary", "text": ":total results, page :page of :last", "placeholders": ["total", "page", "last"], "plural": {"by": "total", "one": ":total result, page :page of :last"}, "description": "The line that says how many rows the list has and which page is shown."},
+        {"key": "pagination.first", "text": "First page", "description": "The accessible name of the control that goes to the first page."},
+        {"key": "pagination.previous", "text": "Previous page", "description": "The accessible name of the control that goes to the previous page."},
+        {"key": "pagination.next", "text": "Next page", "description": "The accessible name of the control that goes to the next page."},
+        {"key": "pagination.last", "text": "Last page", "description": "The accessible name of the control that goes to the last page."},
+        {"key": "pagination.first-short", "text": "First", "description": "The visible word of the control that goes to the first page."},
+        {"key": "pagination.previous-short", "text": "Previous", "description": "The visible word of the control that goes to the previous page."},
+        {"key": "pagination.next-short", "text": "Next", "description": "The visible word of the control that goes to the next page."},
+        {"key": "pagination.last-short", "text": "Last", "description": "The visible word of the control that goes to the last page."},
+        {"key": "textarea.counter", "text": ":count of :max", "placeholders": ["count", "max"], "description": "The counter of a textarea: how many characters are used out of the limit."},
+        {"key": "textarea.limit", "text": "At most :max characters", "placeholders": ["max"], "description": "What the counter of a textarea says before there is any text, and what assistive technology reads as its limit."},
+        {"key": "dialog.close", "text": "Close", "description": "The accessible name of the button that closes a dialog."},
+        {"key": "input.show-password", "text": "Show password", "description": "The accessible name of the button that shows the value of a password field."},
+        {"key": "link.external", "text": "Opens in a new tab", "description": "The note, for assistive technology, that a link opens in a new tab; it takes no room on the page."},
+        {"key": "toast.dismiss", "text": "Dismiss", "description": "The accessible name of the button that hides a toast."},
+        {"key": "toast.notifications", "text": "Notifications", "description": "The accessible name of the region that holds the toasts."},
+        {"key": "file-input.drop", "text": "Drag files here or click to choose", "description": "The words in the place that files are dropped on or clicked, when the control takes more than one file and the author gives none."},
+        {"key": "file-input.drop-single", "text": "Drag a file here or click to choose", "description": "The words in the place that a file is dropped on or clicked, when the control takes one file and the author gives none."},
+        {"key": "file-input.remove", "text": "Remove :name", "placeholders": ["name"], "description": "The accessible name of the button that takes a file out of the list."},
+        {"key": "file-input.too-large", "text": ":name is larger than :size", "placeholders": ["name", "size"], "description": "The reason why a file was refused for its size: the name of the file and the size that is the most."},
+        {"key": "file-input.wrong-type", "text": ":name is not a kind of file that can be used", "placeholders": ["name"], "description": "The reason why a file was refused for its kind."},
+        {"key": "file-input.too-many", "text": "Only :max files can be added", "placeholders": ["max"], "plural": {"by": "max", "one": "Only :max file can be added"}, "description": "The reason why files were refused for their number: the most that the control holds."},
+        {"key": "file-input.progress", "text": "Uploading", "description": "The accessible name of the bar that shows how far the sending of the files has come."},
+        {"key": "image-crop.choose", "text": "Drag a picture here or click to choose", "description": "The words in the place that a picture is dropped on or clicked."},
+        {"key": "image-crop.stage", "text": "Crop area", "description": "The accessible name of the area that shows the picture and the frame."},
+        {"key": "image-crop.keys", "text": "Arrow keys move the picture. Plus and minus scale it. Zero puts it back. Enter keeps the part inside the frame.", "description": "The line, read by assistive technology, that says which keys move and scale the picture."},
+        {"key": "image-crop.zoom", "text": "Zoom", "description": "The accessible name of the slider that scales the picture."},
+        {"key": "image-crop.zoom-in", "text": "Zoom in", "description": "The accessible name of the button that scales the picture up."},
+        {"key": "image-crop.zoom-out", "text": "Zoom out", "description": "The accessible name of the button that scales the picture down."},
+        {"key": "image-crop.submit", "text": "Crop", "description": "The words of the button that keeps the part of the picture that is inside the frame."},
+        {"key": "image-crop.change", "text": "Choose another picture", "description": "The words of the button that goes back to choosing a picture."},
+        {"key": "image-crop.done", "text": "Picture cropped", "description": "The line that says that the file was made."},
+        {"key": "image-crop.unreadable", "text": "This file cannot be read as a picture", "description": "The reason why a chosen file could not be used as a picture, such as a file that is cut short or a kind that the browser cannot show."},
+        {"key": "image-crop.progress", "text": "Uploading", "description": "The accessible name of the bar that shows how far the sending of the file that was made has come."},
+        {"key": "avatar-upload.remove", "text": "Remove the picture", "description": "The words of the button that takes the current picture away."}
+    ],
+    "components": [
+        {
+            "name": "button",
+            "summary": "A control that starts an action.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["primary", "secondary", "danger", "ghost"],
+                    "default": "secondary",
+                    "description": "The visual weight and meaning of the button."
+                },
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "The size of the control.",
+                    "measures": [{"value": "sm", "dimension": "height", "length": "1.75rem"}, {"value": "md", "dimension": "height", "length": "2.25rem"}, {"value": "lg", "dimension": "height", "length": "2.75rem"}]
+                },
+                {
+                    "name": "type",
+                    "type": "enum",
+                    "values": ["button", "submit", "reset"],
+                    "default": "button",
+                    "description": "What the button does inside a form."
+                },
+                {
+                    "name": "disabled",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "The button cannot be activated and is not focusable."
+                },
+                {
+                    "name": "loading",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "The button shows progress and ignores activation until it ends. While it loads, a spinner takes the place of the icon before the label."
+                },
+                {
+                    "name": "icon",
+                    "type": "icon",
+                    "description": "The icon shown before the label. The slot of the same name replaces it."
+                },
+                {
+                    "name": "icon-trailing",
+                    "type": "icon",
+                    "description": "The icon shown after the label. The slot of the same name replaces it."
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The label of the button.", "required": true},
+                {"name": "icon", "description": "Any content in place of the icon before the label.", "required": false},
+                {"name": "icon-trailing", "description": "Any content in place of the icon after the label.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-button",
+                "parts": [
+                    {"name": "data-studeo-button-icon", "description": "The element that holds the icon before the label."},
+                    {"name": "data-studeo-button-icon-trailing", "description": "The element that holds the icon after the label."},
+                    {"name": "data-studeo-button-spinner", "description": "The element that holds the spinner while the button loads."}
+                ],
+                "states": ["data-studeo-loading", "data-studeo-disabled"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "button",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Activates the button."},
+                    {"key": "Space", "behavior": "Activates the button."}
+                ],
+                "aria": [
+                    {"attribute": "aria-busy", "when": "The button is loading."},
+                    {"attribute": "aria-disabled", "when": "The button is loading, so that it stays focusable while it ignores activation."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": [
+                "color-accent",
+                "color-accent-foreground",
+                "color-accent-subtle",
+                "color-danger",
+                "color-danger-foreground",
+                "color-surface",
+                "color-text",
+                "color-text-muted",
+                "color-border",
+                "color-border-strong",
+                "color-focus-ring",
+                "radius-control"
+            ],
+            "composes": ["icon", "spinner"],
+            "fixtures": [
+                {"name": "default", "description": "A button with a label.", "props": {}, "slots": {"default": "Save"}},
+                {"name": "loading", "description": "A button while its action runs.", "props": {"loading": true}, "slots": {"default": "Save"}},
+                {"name": "disabled", "description": "A button that is switched off.", "props": {"disabled": true}, "slots": {"default": "Save"}},
+                {"name": "with-icon", "description": "A button with an icon before its label.", "props": {"icon": "check"}, "slots": {"default": "Save"}}
+            ]
+        },
+        {
+            "name": "icon",
+            "summary": "A small picture that carries a meaning or decorates.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "name",
+                    "type": "icon",
+                    "required": true,
+                    "description": "The name of the icon."
+                },
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "The size of the icon.",
+                    "measures": [{"value": "sm", "dimension": "size", "length": "0.875rem"}, {"value": "md", "dimension": "size", "length": "1rem"}, {"value": "lg", "dimension": "size", "length": "1.25rem"}]
+                },
+                {
+                    "name": "label",
+                    "type": "string",
+                    "description": "A name for assistive technology. Without it the icon only decorates and is hidden from assistive technology."
+                }
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-icon",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "img",
+                "label": "aria-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-hidden", "when": "The icon has no label."},
+                    {"attribute": "aria-label", "when": "The icon has a label."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": [],
+            "composes": [],
+            "fixtures": [
+                {"name": "decorative", "description": "An icon that only decorates.", "props": {"name": "eye"}, "slots": {}},
+                {"name": "labelled", "description": "An icon that carries a meaning.", "props": {"name": "check", "label": "Saved"}, "slots": {}}
+            ]
+        },
+        {
+            "name": "spinner",
+            "summary": "A turning picture that shows that something is loading; it stands still when the user asks for less motion.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "The size of the spinner.",
+                    "measures": [{"value": "sm", "dimension": "size", "length": "0.875rem"}, {"value": "md", "dimension": "size", "length": "1rem"}, {"value": "lg", "dimension": "size", "length": "1.25rem"}]
+                },
+                {
+                    "name": "label",
+                    "type": "string",
+                    "description": "A name for assistive technology. Without it the spinner only decorates and is hidden from assistive technology."
+                }
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-spinner",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "status",
+                "label": "aria-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-hidden", "when": "The spinner has no label."},
+                    {"attribute": "aria-label", "when": "The spinner has a label."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": [],
+            "composes": [],
+            "fixtures": [
+                {"name": "decorative", "description": "A spinner that only decorates.", "props": {}, "slots": {}},
+                {"name": "labelled", "description": "A spinner that tells that content is loading.", "props": {"label": "Loading"}, "slots": {}}
+            ]
+        },
+        {
+            "name": "label",
+            "summary": "The visible name of a control.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "required",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Adds a mark that tells the reader that the control must be filled in."
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The text of the label.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-label",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": null,
+                "label": "content",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A label.", "props": {}, "slots": {"default": "Email"}},
+                {"name": "required", "description": "A label of a control that must be filled in.", "props": {"required": true}, "slots": {"default": "Email"}}
+            ]
+        },
+        {
+            "name": "error",
+            "summary": "The message that says why a value is refused.",
+            "status": "draft",
+            "props": [],
+            "slots": [
+                {"name": "default", "description": "The text of the message.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-error",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "alert",
+                "label": "none",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-danger-text"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "An error message.", "props": {}, "slots": {"default": "Enter a valid email address."}}
+            ]
+        },
+        {
+            "name": "field",
+            "summary": "A control with its label, its hint and its error, tied together.",
+            "status": "draft",
+            "props": [],
+            "slots": [
+                {"name": "default", "description": "The control. The first form control of this slot is the one that the field ties to its label, its hint and its error. A control that draws its own label, hint or error, such as a checkbox or a switch, is not put in a field.", "required": true},
+                {"name": "label", "description": "The label of the control.", "required": false},
+                {"name": "hint", "description": "A line that helps to fill the control in.", "required": false},
+                {"name": "error", "description": "The message that says why the value is refused.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-field",
+                "parts": [],
+                "states": ["data-studeo-invalid"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": null,
+                "label": "none",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."},
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": [],
+            "composes": ["label", "error"],
+            "fixtures": [
+                {
+                    "name": "default",
+                    "description": "A field with a label and a hint.",
+                    "props": {},
+                    "slots": {"default": {"fixture": "input.bare"}, "label": "Email", "hint": "We never share it."}
+                },
+                {
+                    "name": "invalid",
+                    "description": "A field whose value is refused.",
+                    "props": {},
+                    "slots": {"default": {"fixture": "input.bare"}, "label": "Email", "error": "Enter a valid email address."}
+                }
+            ]
+        },
+        {
+            "name": "input",
+            "summary": "A control for a line of text.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["outline", "filled"],
+                    "default": "outline",
+                    "description": "Whether the control is outlined (a border and the fill of a field) or filled (the surface colour, with a border that is clear only against the page: not for a control inside a card)."
+                },
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "The size of the control.",
+                    "measures": [{"value": "sm", "dimension": "height", "length": "1.75rem"}, {"value": "md", "dimension": "height", "length": "2.25rem"}, {"value": "lg", "dimension": "height", "length": "2.75rem"}]
+                },
+                {
+                    "name": "type",
+                    "type": "enum",
+                    "values": ["text", "email", "password", "search", "tel", "url", "number"],
+                    "default": "text",
+                    "description": "The kind of value."
+                },
+                {
+                    "name": "label",
+                    "type": "string",
+                    "description": "The compact form: a label, which builds the field around the control."
+                },
+                {
+                    "name": "hint",
+                    "type": "string",
+                    "description": "The compact form: a line that helps to fill the control in."
+                },
+                {
+                    "name": "error",
+                    "type": "string",
+                    "description": "The compact form: the message that says why the value is refused. It also marks the control as invalid."
+                },
+                {
+                    "name": "icon",
+                    "type": "icon",
+                    "description": "The icon shown before the text. The slot of the same name replaces it."
+                },
+                {
+                    "name": "icon-trailing",
+                    "type": "icon",
+                    "description": "The icon shown after the text. The slot of the same name replaces it."
+                },
+                {
+                    "name": "viewable",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "For a password: adds a button that shows and hides the value."
+                },
+                {
+                    "name": "disabled",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "The control cannot be changed or focused."
+                },
+                {
+                    "name": "readonly",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "The value can be read and selected but not changed."
+                },
+                {
+                    "name": "loading",
+                    "type": "boolean",
+                    "default": false,
+                    "description": "The control shows that something is in progress."
+                },
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "icon", "description": "Any content in place of the icon before the text.", "required": false},
+                {"name": "icon-trailing", "description": "Any content in place of the icon after the text.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-input",
+                "parts": [
+                    {"name": "data-studeo-input-control", "description": "The element that takes the text."},
+                    {"name": "data-studeo-input-reveal", "description": "The button that shows and hides a password. Its accessible name is Show password."},
+                    {"name": "data-studeo-input-icon", "description": "The element that holds the icon before the text."},
+                    {"name": "data-studeo-input-icon-trailing", "description": "The element that holds the icon after the text."},
+                    {"name": "data-studeo-input-error", "description": "The element that holds the error message of the compact form."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-readonly", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-input-control",
+            "accessibility": {
+                "role": "textbox",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Submits the form that holds the control."},
+                    {"key": "Enter or Space on the reveal button", "behavior": "Shows or hides the password."}
+                ],
+                "aria": [
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."},
+                    {"attribute": "aria-busy", "when": "On the control, while it is loading."},
+                    {"attribute": "aria-pressed", "when": "On the reveal button: true while the password is shown."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The reveal button of a password switches the type of the control; every other use needs no script. Without the script the reveal button does nothing and the password stays hidden."},
+            "tokens": [
+                "color-surface",
+                "color-border-strong",
+                "color-field",
+                "color-text",
+                "color-text-muted",
+                "color-focus-ring",
+                "color-danger-text",
+                "radius-control"
+            ],
+            "composes": ["field", "label", "error", "icon", "button"],
+            "messages": ["input.show-password"],
+            "fixtures": [
+                {"name": "default", "description": "A labelled input for an address.", "props": {"label": "Email", "type": "email"}, "slots": {}},
+                {"name": "hint", "description": "An input with a hint.", "props": {"label": "Email", "type": "email", "hint": "We never share it."}, "slots": {}},
+                {"name": "invalid", "description": "An input whose value is refused.", "props": {"label": "Email", "type": "email", "error": "Enter a valid email address."}, "slots": {}},
+                {"name": "disabled", "description": "An input that is switched off.", "props": {"label": "Email", "type": "email", "disabled": true}, "slots": {}},
+                {"name": "loading", "description": "An input while something is in progress.", "props": {"label": "Email", "type": "email", "loading": true}, "slots": {}},
+                {"name": "readonly", "description": "An input whose value can be read but not changed.", "props": {"label": "Email", "type": "email", "readonly": true}, "slots": {}},
+                {"name": "password", "description": "A password with the button that shows it.", "props": {"label": "Password", "type": "password", "viewable": true}, "slots": {}},
+                {"name": "with-icon", "description": "An input with an icon before the text.", "props": {"label": "Search", "type": "search", "icon": "search"}, "slots": {}},
+                {"name": "bare", "description": "A control with no label of its own, to be placed in a field.", "props": {}, "slots": {}}
+            ]
+        },
+        {
+            "name": "checkbox",
+            "summary": "A control that turns one choice on or off.",
+            "status": "draft",
+            "props": [
+                {"name": "label", "type": "string", "description": "The compact form: the text of the label, built next to the box."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that explains the choice."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the choice is refused. It also marks the control as invalid."},
+                {"name": "checked", "type": "boolean", "default": false, "description": "Whether the choice starts on."},
+                {"name": "indeterminate", "type": "boolean", "default": false, "description": "The choice is neither on nor off, as for the parent of a set that is partly chosen."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be changed or focused."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "default", "description": "Any content in place of the text of the label.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-checkbox",
+                "parts": [
+                    {"name": "data-studeo-checkbox-control", "description": "The native element that holds the choice."},
+                    {"name": "data-studeo-checkbox-box", "description": "The drawn box with its mark."},
+                    {"name": "data-studeo-checkbox-label", "description": "The element that holds the label and the hint."},
+                    {"name": "data-studeo-checkbox-error", "description": "The element that holds the error message."}
+                ],
+                "states": ["data-studeo-checked", "data-studeo-indeterminate", "data-studeo-disabled", "data-studeo-invalid"]
+            },
+            "attributesTarget": "data-studeo-checkbox-control",
+            "accessibility": {
+                "role": "checkbox",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Space", "behavior": "Turns the choice on or off."}
+                ],
+                "aria": [
+                    {"attribute": "aria-checked", "when": "On the control: mixed while the choice is indeterminate."},
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The mixed state of a checkbox can be set only through a property of the element, which takes script. Keeping the state attributes of the root in step with the control after the user changes it takes a small script too; every other use needs none. Without the script a mixed checkbox is announced as mixed but is drawn empty."},
+            "tokens": [
+                "color-accent",
+                "color-accent-foreground",
+                "color-border-strong",
+                "color-surface",
+                "color-focus-ring",
+                "color-text",
+                "color-danger-text",
+                "radius-control"
+            ],
+            "composes": ["icon", "label", "error"],
+            "fixtures": [
+                {"name": "default", "description": "A checkbox that is off.", "props": {"label": "Remember me"}, "slots": {}},
+                {"name": "checked", "description": "A checkbox that is on.", "props": {"label": "Remember me", "checked": true}, "slots": {}},
+                {"name": "indeterminate", "description": "A checkbox that is neither on nor off.", "props": {"label": "Select all", "indeterminate": true}, "slots": {}},
+                {"name": "disabled", "description": "A checkbox that is switched off.", "props": {"label": "Remember me", "disabled": true}, "slots": {}},
+                {"name": "invalid", "description": "A checkbox whose choice is refused.", "props": {"label": "I accept the terms", "error": "You must accept the terms."}, "slots": {}},
+                {"name": "with-hint", "description": "A checkbox with a hint.", "props": {"label": "Remember me", "hint": "Keeps you signed in on this device."}, "slots": {}}
+            ]
+        },
+        {
+            "name": "switch",
+            "summary": "A control that turns a setting on or off at once.",
+            "status": "draft",
+            "props": [
+                {"name": "label", "type": "string", "description": "The compact form: the text of the label, built next to the switch."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that explains the setting."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the change is refused. It also marks the control as invalid."},
+                {"name": "checked", "type": "boolean", "default": false, "description": "Whether the setting starts on."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be changed or focused."},
+                {"name": "loading", "type": "boolean", "default": false, "description": "The change is being saved."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "default", "description": "Any content in place of the text of the label.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-switch",
+                "parts": [
+                    {"name": "data-studeo-switch-control", "description": "The native element that holds the setting."},
+                    {"name": "data-studeo-switch-track", "description": "The drawn track."},
+                    {"name": "data-studeo-switch-thumb", "description": "The drawn thumb that moves along the track."},
+                    {"name": "data-studeo-switch-label", "description": "The element that holds the label and the hint."},
+                    {"name": "data-studeo-switch-error", "description": "The element that holds the error message."}
+                ],
+                "states": ["data-studeo-checked", "data-studeo-disabled", "data-studeo-invalid", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-switch-control",
+            "accessibility": {
+                "role": "switch",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Space", "behavior": "Turns the setting on or off."}
+                ],
+                "aria": [
+                    {"attribute": "aria-busy", "when": "On the control, while the change is being saved."},
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The control, the keyboard and the form work without script. Keeping the state attribute of the root in step with the control after the user changes it takes a small script. A switch that is loading must not change by any route, and a native control cannot ignore the keyboard without script: the Space key and a click on a loading switch are ignored by script."},
+            "tokens": [
+                "color-accent",
+                "color-border-strong",
+                "color-surface",
+                "color-focus-ring",
+                "color-text",
+                "color-danger-text",
+                "radius-pill"
+            ],
+            "composes": ["label", "error"],
+            "fixtures": [
+                {"name": "default", "description": "A switch that is off.", "props": {"label": "Notifications"}, "slots": {}},
+                {"name": "checked", "description": "A switch that is on.", "props": {"label": "Notifications", "checked": true}, "slots": {}},
+                {"name": "disabled", "description": "A switch that is switched off.", "props": {"label": "Notifications", "disabled": true}, "slots": {}},
+                {"name": "loading", "description": "A switch while its change is saved.", "props": {"label": "Notifications", "loading": true}, "slots": {}},
+                {"name": "invalid", "description": "A switch whose change is refused.", "props": {"label": "Notifications", "error": "Turn this on to continue."}, "slots": {}},
+                {"name": "with-hint", "description": "A switch with a hint.", "props": {"label": "Notifications", "hint": "Sent by email."}, "slots": {}}
+            ]
+        },
+        {
+            "name": "code-input",
+            "summary": "A control for a short code, such as the code of an authenticator app or a recovery code.",
+            "status": "draft",
+            "props": [
+                {"name": "length", "type": "integer", "default": 6, "description": "The number of characters of the code."},
+                {
+                    "name": "kind",
+                    "type": "enum",
+                    "values": ["numeric", "alphanumeric"],
+                    "default": "numeric",
+                    "description": "Whether the code is made of digits only or of letters and digits."
+                },
+                {"name": "label", "type": "string", "description": "The compact form: a label, which builds the field around the control."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that helps to fill the control in."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the code is refused. It also marks the control as invalid."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be changed or focused."},
+                {"name": "loading", "type": "boolean", "default": false, "description": "The code is being checked."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-code-input",
+                "parts": [
+                    {"name": "data-studeo-code-input-control", "description": "The one native element that takes the whole code. Its look of separate boxes is made by style, so that the code can be pasted and filled in by the browser."},
+                    {"name": "data-studeo-code-input-error", "description": "The element that holds the error message."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-code-input-control",
+            "accessibility": {
+                "role": "textbox",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Submits the form that holds the control."}
+                ],
+                "aria": [
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."},
+                    {"attribute": "aria-busy", "when": "On the control, while the code is being checked."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": [
+                "color-border-strong",
+                "color-field",
+                "color-text",
+                "color-focus-ring",
+                "color-danger-text",
+                "radius-control",
+                "font-family-mono"
+            ],
+            "composes": ["label", "error"],
+            "variables": [
+                {"name": "--studeo-code-length", "description": "The number of characters of the code. The component sets it, and the classes that draw the line under each character and the width of the control read it."}
+            ],
+            "fixtures": [
+                {"name": "default", "description": "A code input for a numeric code.", "props": {"label": "Authentication code"}, "slots": {}},
+                {"name": "hint", "description": "A code input with a hint.", "props": {"label": "Authentication code", "hint": "Six digits from your authenticator app."}, "slots": {}},
+                {"name": "invalid", "description": "A code input whose code is refused.", "props": {"label": "Authentication code", "error": "The code is not valid."}, "slots": {}},
+                {"name": "alphanumeric", "description": "A code input for a recovery code.", "props": {"label": "Recovery code", "kind": "alphanumeric", "length": 10}, "slots": {}},
+                {"name": "disabled", "description": "A code input that is switched off.", "props": {"label": "Authentication code", "disabled": true}, "slots": {}},
+                {"name": "loading", "description": "A code input while the code is being checked.", "props": {"label": "Authentication code", "loading": true}, "slots": {}}
+            ]
+        },
+        {
+            "name": "heading",
+            "summary": "A title. Its level in the outline of the page is set apart from its size.",
+            "status": "draft",
+            "props": [
+                {"name": "level", "type": "integer", "default": 2, "description": "The level in the outline of the page, from 1 to 6. It does not change the size."},
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg", "xl"],
+                    "default": "md",
+                    "description": "How large the title is drawn.",
+                    "measures": [{"value": "sm", "dimension": "font-size", "length": "1rem"}, {"value": "md", "dimension": "font-size", "length": "1.125rem"}, {"value": "lg", "dimension": "font-size", "length": "1.25rem"}, {"value": "xl", "dimension": "font-size", "length": "1.5rem"}]
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The text of the title.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-heading",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "heading",
+                "label": "content",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A title at level two.", "props": {}, "slots": {"default": "Account settings"}},
+                {"name": "page-title", "description": "A title at level one, drawn large.", "props": {"level": 1, "size": "xl"}, "slots": {"default": "Account settings"}},
+                {"name": "small", "description": "A title at level three, drawn small.", "props": {"level": 3, "size": "sm"}, "slots": {"default": "Two-factor authentication"}}
+            ]
+        },
+        {
+            "name": "text",
+            "summary": "A paragraph of running text.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["default", "muted"],
+                    "default": "default",
+                    "description": "Whether the text has the main colour or the muted one."
+                },
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "How large the text is drawn.",
+                    "measures": [{"value": "sm", "dimension": "font-size", "length": "0.875rem"}, {"value": "md", "dimension": "font-size", "length": "1rem"}, {"value": "lg", "dimension": "font-size", "length": "1.125rem"}]
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The text.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-text",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": null,
+                "label": "content",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text", "color-text-muted"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A paragraph.", "props": {}, "slots": {"default": "Choose how you sign in."}},
+                {"name": "muted", "description": "A paragraph in the muted colour.", "props": {"variant": "muted", "size": "sm"}, "slots": {"default": "Last changed a year ago."}}
+            ]
+        },
+        {
+            "name": "link",
+            "summary": "A way to go to another address. It marks the place the user is in.",
+            "status": "draft",
+            "props": [
+                {"name": "href", "type": "url", "description": "The address: a relative address, or one that starts with http, https, mailto or tel. Any other address, such as one that runs a script, is not used. A link with no address, or with an address that is not used, is a disabled link: it is shown without an address, it is not a link for assistive technology, it cannot take the focus and it does not take the pointer."},
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["default", "subtle", "button"],
+                    "default": "default",
+                    "description": "Whether the link is underlined and coloured, has the colour of the text around it, or is drawn like a button of the default variant. A disabled link of the variant button is subdued."
+                },
+                {"name": "current", "type": "boolean", "default": false, "description": "The address is the place the user is in: the link is marked as the current page."},
+                {"name": "external", "type": "boolean", "default": false, "description": "The address opens in a new window or tab, and the link says so."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The text of the link.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-link",
+                "parts": [
+                    {"name": "data-studeo-link-external", "description": "The text that tells assistive technology that the address opens in a new window or tab. It is hidden from sight. The words are a text of the implementation that a host can translate; in English they are: Opens in a new tab."}
+                ],
+                "states": ["data-studeo-current", "data-studeo-disabled"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "link",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Follows the link."}
+                ],
+                "aria": [
+                    {"attribute": "aria-current", "when": "The link is the current place. The value is page."},
+                    {"attribute": "aria-disabled", "when": "The link has no address that is used: it is then not a link, it carries the disabled state and the value is true."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-accent-text", "color-text", "color-text-muted", "color-surface", "color-border", "color-border-strong", "color-accent-subtle", "color-focus-ring", "radius-control"],
+            "composes": [],
+            "messages": ["link.external"],
+            "fixtures": [
+                {"name": "default", "description": "A link.", "props": {"href": "/settings"}, "slots": {"default": "Settings"}},
+                {"name": "current", "description": "The link of the place the user is in.", "props": {"href": "/settings", "current": true}, "slots": {"default": "Settings"}},
+                {"name": "external", "description": "A link that opens in a new window or tab.", "props": {"href": "https://example.com/help", "external": true}, "slots": {"default": "Help"}},
+                {"name": "subtle", "description": "A link in the colour of its text.", "props": {"href": "/settings", "variant": "subtle"}, "slots": {"default": "Settings"}},
+                {"name": "button", "description": "A link that is drawn like a button.", "props": {"href": "/settings", "variant": "button"}, "slots": {"default": "Settings"}},
+                {"name": "disabled", "description": "A link with no address.", "props": {}, "slots": {"default": "Settings"}},
+                {"name": "button-disabled", "description": "A link with no address that is drawn like a button.", "props": {"variant": "button"}, "slots": {"default": "Settings"}}
+            ]
+        },
+        {
+            "name": "alert",
+            "summary": "A message that stays in the page until the situation changes or the user dismisses it.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["info", "success", "warning", "danger"],
+                    "default": "info",
+                    "description": "What the message is about."
+                },
+                {
+                    "name": "icon",
+                    "type": "icon",
+                    "description": "The icon shown before the message. Without it the alert shows the icon of its variant. The slot of the same name replaces it."
+                },
+                {"name": "dismissible", "type": "boolean", "default": false, "description": "Adds a button that hides the alert."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The message.", "required": true},
+                {"name": "title", "description": "A short line above the message.", "required": false},
+                {"name": "icon", "description": "Any content in place of the icon before the message.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-alert",
+                "parts": [
+                    {"name": "data-studeo-alert-icon", "description": "The element that holds the icon."},
+                    {"name": "data-studeo-alert-title", "description": "The element that holds the title."},
+                    {"name": "data-studeo-alert-body", "description": "The element that holds the message."},
+                    {"name": "data-studeo-alert-dismiss", "description": "The button that hides the alert. Its accessible name is Dismiss."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "status",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "On the dismiss button: hides the alert."},
+                    {"key": "Space", "behavior": "On the dismiss button: hides the alert."}
+                ],
+                "aria": []
+            },
+            "script": {"need": "optional", "reason": "Hiding the alert at the press of the dismiss button needs a small script, unless the page is drawn again by the server. Without the script the dismiss button does nothing and the alert stays."},
+            "tokens": [
+                "color-info-subtle",
+                "color-info-text",
+                "color-success-subtle",
+                "color-success-text",
+                "color-warning-subtle",
+                "color-warning-text",
+                "color-danger-subtle",
+                "color-danger-text",
+                "color-focus-ring",
+                "radius-container"
+            ],
+            "composes": ["icon", "button"],
+            "messages": ["alert.dismiss"],
+            "fixtures": [
+                {"name": "default", "description": "An informing message.", "props": {}, "slots": {"default": "Your session ends in ten minutes."}},
+                {"name": "success", "description": "A message that something worked.", "props": {"variant": "success"}, "slots": {"default": "Your password was changed."}},
+                {"name": "warning", "description": "A message that asks for care.", "props": {"variant": "warning"}, "slots": {"default": "Your password has not changed in a year."}},
+                {"name": "danger", "description": "A message that something failed.", "props": {"variant": "danger"}, "slots": {"default": "The code is not valid."}},
+                {"name": "with-title", "description": "A message with a title.", "props": {"variant": "warning"}, "slots": {"default": "Add a second way to sign in.", "title": "Your account has one way in"}},
+                {"name": "dismissible", "description": "A message that the user can hide.", "props": {"variant": "info", "dismissible": true}, "slots": {"default": "Your session ends in ten minutes."}}
+            ]
+        },
+        {
+            "name": "card",
+            "summary": "A surface that groups what belongs together: a header, a body and a footer.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["outline", "raised"],
+                    "default": "outline",
+                    "description": "Whether the card is set off by a border or by a shadow."
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The body.", "required": true},
+                {"name": "header", "description": "What stands above the body, such as a title.", "required": false},
+                {"name": "footer", "description": "What stands below the body, such as actions or links.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-card",
+                "parts": [
+                    {"name": "data-studeo-card-header", "description": "The element that holds the header."},
+                    {"name": "data-studeo-card-body", "description": "The element that holds the body."},
+                    {"name": "data-studeo-card-footer", "description": "The element that holds the footer."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": null,
+                "label": "none",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-surface", "color-border", "radius-container"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A card with a body.", "props": {}, "slots": {"default": {"fixture": "text.default"}}},
+                {"name": "with-header-and-footer", "description": "A card with a header, a body and a footer.", "props": {}, "slots": {"default": {"fixture": "text.default"}, "header": {"fixture": "heading.default"}, "footer": {"fixture": "link.default"}}},
+                {"name": "raised", "description": "A card set off by a shadow.", "props": {"variant": "raised"}, "slots": {"default": {"fixture": "text.default"}}}
+            ]
+        },
+        {
+            "name": "table",
+            "summary": "Rows and columns of data, with a caption and a message for when there are no rows.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["plain", "striped"],
+                    "default": "plain",
+                    "description": "Whether every row looks the same or the rows alternate."
+                },
+                {"name": "loading", "type": "boolean", "default": false, "description": "The rows are being replaced."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The rows of the body.", "required": false},
+                {"name": "head", "description": "The column headers. The table puts them in one row.", "required": false},
+                {"name": "caption", "description": "A line that names the table.", "required": false},
+                {"name": "empty", "description": "The message that is shown when the body has no rows.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-table",
+                "parts": [
+                    {"name": "data-studeo-table-caption", "description": "The element that holds the caption."},
+                    {"name": "data-studeo-table-head", "description": "The element that holds the row of column headers."},
+                    {"name": "data-studeo-table-body", "description": "The element that holds the rows."},
+                    {"name": "data-studeo-table-empty", "description": "The element that holds the message shown when there are no rows."}
+                ],
+                "states": ["data-studeo-loading"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "table",
+                "label": "associated-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-busy", "when": "While the rows are being replaced."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-surface", "color-border", "color-text", "color-text-muted", "color-accent-subtle", "radius-container"],
+            "composes": ["table-column", "table-row", "table-cell"],
+            "fixtures": [
+                {"name": "bare", "description": "A table with nothing in it: the place where a column, a row or a cell is shown by itself.", "props": {}, "slots": {}},
+                {"name": "default", "description": "A table with a column header and a row.", "props": {}, "slots": {"default": [{"fixture": "table-row.default"}], "head": [{"fixture": "table-column.default"}], "caption": "Users"}},
+                {"name": "striped", "description": "A table whose rows alternate.", "props": {"variant": "striped"}, "slots": {"default": [{"fixture": "table-row.default"}, {"fixture": "table-row.default"}], "head": [{"fixture": "table-column.default"}]}},
+                {"name": "empty", "description": "A table with no rows.", "props": {}, "slots": {"head": [{"fixture": "table-column.default"}], "empty": "No users yet."}},
+                {"name": "loading", "description": "A table whose rows are being replaced.", "props": {"loading": true}, "slots": {"default": [{"fixture": "table-row.default"}], "head": [{"fixture": "table-column.default"}]}}
+            ]
+        },
+        {
+            "name": "table-column",
+            "summary": "The header of one column. When the list can be sorted by the column it is a link to the address that sorts by it.",
+            "status": "draft",
+            "props": [
+                {"name": "href", "type": "url", "description": "The address that sorts the list by this column. Without it the column cannot be sorted by."},
+                {
+                    "name": "sorted",
+                    "type": "enum",
+                    "values": ["ascending", "descending"],
+                    "description": "The direction in which the list is now sorted by this column. Without it the list is not sorted by this column."
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The name of the column.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-table-column",
+                "parts": [
+                    {"name": "data-studeo-table-column-link", "description": "The link that sorts the list. It holds the name of the column and, when the list is sorted by the column, the chevron that shows the direction."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "columnheader",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "On the link of a sortable column: follows it."}
+                ],
+                "aria": [
+                    {"attribute": "aria-sort", "when": "While the list is sorted by this column. The value is ascending or descending."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text", "color-text-muted", "color-focus-ring"],
+            "composes": ["icon"],
+            "fixtures": [
+                {"name": "default", "description": "A column that cannot be sorted by.", "props": {}, "slots": {"default": "Name"}, "in": {"fixture": "table.bare", "slot": "head"}},
+                {"name": "sortable", "description": "A column that the list can be sorted by.", "props": {"href": "/users?sort=name"}, "slots": {"default": "Name"}, "in": {"fixture": "table.bare", "slot": "head"}},
+                {"name": "ascending", "description": "A column that the list is sorted by, from first to last.", "props": {"href": "/users?sort=-name", "sorted": "ascending"}, "slots": {"default": "Name"}, "in": {"fixture": "table.bare", "slot": "head"}},
+                {"name": "descending", "description": "A column that the list is sorted by, from last to first.", "props": {"href": "/users", "sorted": "descending"}, "slots": {"default": "Name"}, "in": {"fixture": "table.bare", "slot": "head"}}
+            ]
+        },
+        {
+            "name": "table-row",
+            "summary": "One row of the body: the cells of one record.",
+            "status": "draft",
+            "props": [],
+            "slots": [
+                {"name": "default", "description": "The cells of the row.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-table-row",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "row",
+                "label": "none",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-border", "color-accent-subtle"],
+            "composes": ["table-cell"],
+            "fixtures": [
+                {"name": "bare", "description": "A row with no cell: the place where a cell is shown by itself.", "props": {}, "slots": {}, "in": {"fixture": "table.bare", "slot": "default"}},
+                {"name": "default", "description": "A row with a cell.", "props": {}, "slots": {"default": [{"fixture": "table-cell.default"}]}, "in": {"fixture": "table.bare", "slot": "default"}}
+            ]
+        },
+        {
+            "name": "table-cell",
+            "summary": "One cell of a row.",
+            "status": "draft",
+            "props": [],
+            "slots": [
+                {"name": "default", "description": "What the cell shows.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-table-cell",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "cell",
+                "label": "content",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A cell with a text.", "props": {}, "slots": {"default": "Ada Lovelace"}, "in": {"fixture": "table-row.bare", "slot": "default"}}
+            ]
+        },
+        {
+            "name": "data-table",
+            "summary": "A table of a long list that the server pages, sorts and filters, with a search, filters and paging controls.",
+            "status": "draft",
+            "props": [
+                {"name": "label", "type": "string", "required": true, "description": "The name of the list, for assistive technology."},
+                {"name": "search", "type": "string", "description": "The text that the list is now searched for. It fills the search field."},
+                {"name": "searchable", "type": "boolean", "default": true, "description": "Whether the search field is shown."},
+                {"name": "sort", "type": "string", "description": "The sort the list answer was made with, as the server names it. A minus sign at the start asks for the descending order. It is sent under the name sort, with the search."},
+                {"name": "current-page", "type": "integer", "default": 1, "description": "The page shown (current_page of the answer)."},
+                {"name": "last-page", "type": "integer", "default": 1, "description": "The last page (last_page of the answer)."},
+                {"name": "per-page", "type": "integer", "default": 25, "description": "The number of rows on a page (per_page of the answer)."},
+                {"name": "per-page-options", "type": "list", "default": [10, 25, 50, 100], "description": "The page sizes that the server accepts, as whole numbers. They fill the choice of the page size. When it is left out, the sizes are 10, 25, 50 and 100."},
+                {"name": "total", "type": "integer", "default": 0, "description": "The number of rows in all pages (total of the answer). When it is zero the empty message is shown."},
+                {"name": "first-url", "type": "url", "description": "The address of the first page (first of the links of the answer). Left out when there is none."},
+                {"name": "last-url", "type": "url", "description": "The address of the last page. Left out when there is none."},
+                {"name": "previous-url", "type": "url", "description": "The address of the previous page. Left out when there is none."},
+                {"name": "next-url", "type": "url", "description": "The address of the next page. Left out when there is none."},
+                {"name": "loading", "type": "boolean", "default": false, "description": "Another page is being loaded."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The table.", "required": false},
+                {"name": "filters", "description": "The controls that narrow the list, such as a choice of status.", "required": false},
+                {"name": "actions", "description": "What stands at the end of the toolbar, such as a button that adds a row.", "required": false},
+                {"name": "empty", "description": "The message that is shown when the list has no rows.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-data-table",
+                "parts": [
+                    {"name": "data-studeo-data-table-toolbar", "description": "The element that holds the search, the filters and the actions."},
+                    {"name": "data-studeo-data-table-search", "description": "The field that takes the text to search for. Its accessible name is Search. It is sent under the name search, and sending it asks the server for the first page."},
+                    {"name": "data-studeo-data-table-empty", "description": "The element that holds the message shown when the list has no rows."}
+                ],
+                "states": ["data-studeo-loading"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "region",
+                "label": "aria-label",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "On the search field: sends the search."}
+                ],
+                "aria": [
+                    {"attribute": "aria-busy", "when": "On the root, while another page is being loaded."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The search, the sorting and the paging work without script: the search is a form and the sort and the pages are links. Sending a new page size at once, when it is chosen, takes a small script, which the pagination brings."},
+            "tokens": ["color-surface", "color-border", "color-text", "color-text-muted", "radius-container"],
+            "composes": ["table", "input", "pagination", "icon"],
+            "messages": [
+                "data-table.search",
+                "data-table.empty"
+            ],
+            "fixtures": [
+                {
+                    "name": "default",
+                    "description": "The first of three pages.",
+                    "props": {"label": "Users", "current-page": 1, "last-page": 3, "per-page": 25, "total": 60, "last-url": "/users?page=3", "next-url": "/users?page=2"},
+                    "slots": {"default": {"fixture": "table.default"}, "filters": "Status: all"}
+                },
+                {
+                    "name": "last-page",
+                    "description": "The last of three pages.",
+                    "props": {"label": "Users", "current-page": 3, "last-page": 3, "per-page": 25, "total": 60, "first-url": "/users?page=1", "previous-url": "/users?page=2"},
+                    "slots": {"default": {"fixture": "table.default"}}
+                },
+                {
+                    "name": "sizes",
+                    "description": "A list that offers its own page sizes.",
+                    "props": {"label": "Users", "per-page": 20, "per-page-options": [10, 20, 40], "total": 60, "last-page": 3, "next-url": "/users?page=2"},
+                    "slots": {"default": {"fixture": "table.default"}}
+                },
+                {
+                    "name": "sorted",
+                    "description": "A list sorted from last to first by name.",
+                    "props": {"label": "Users", "sort": "-name", "total": 2},
+                    "slots": {"default": {"fixture": "table.default"}}
+                },
+                {
+                    "name": "searched",
+                    "description": "A list that was searched for a text.",
+                    "props": {"label": "Users", "search": "ada", "total": 1},
+                    "slots": {"default": {"fixture": "table.default"}}
+                },
+                {
+                    "name": "empty",
+                    "description": "A list with no rows.",
+                    "props": {"label": "Users", "search": "zzz", "total": 0},
+                    "slots": {"empty": "No users match your search."}
+                },
+                {
+                    "name": "no-results",
+                    "description": "A list with no rows and no words of its own: the component writes its default message.",
+                    "props": {"label": "Users", "total": 0},
+                    "slots": {}
+                },
+                {
+                    "name": "loading",
+                    "description": "A list while another page is loading.",
+                    "props": {"label": "Users", "current-page": 1, "last-page": 3, "total": 60, "next-url": "/users?page=2", "loading": true},
+                    "slots": {"default": {"fixture": "table.loading"}}
+                }
+            ]
+        },
+        {
+            "name": "dialog",
+            "summary": "A window over the page that asks for the user's attention until it is closed. While it is open, the rest of the page cannot be used.",
+            "status": "draft",
+            "props": [
+                {"name": "open", "type": "boolean", "default": false, "description": "Whether the dialog is open."},
+                {
+                    "name": "size",
+                    "type": "enum",
+                    "values": ["sm", "md", "lg"],
+                    "default": "md",
+                    "description": "How wide the dialog is: narrow, medium or wide.",
+                    "measures": [{"value": "sm", "dimension": "width", "length": "28rem"}, {"value": "md", "dimension": "width", "length": "36rem"}, {"value": "lg", "dimension": "width", "length": "48rem"}]
+                },
+                {"name": "blur", "type": "enum", "values": ["none", "sm", "md"], "default": "none", "description": "How much the page behind the dialog is blurred: not at all, a little or more.", "measures": [{"value": "none", "dimension": "blur", "length": "0rem"}, {"value": "sm", "dimension": "blur", "length": "0.5rem"}, {"value": "md", "dimension": "blur", "length": "0.75rem"}]}
+            ],
+            "slots": [
+                {"name": "title", "description": "The title. It is the name of the dialog.", "required": true},
+                {"name": "default", "description": "The body.", "required": true},
+                {"name": "footer", "description": "The actions, such as the buttons that confirm and cancel.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-dialog",
+                "parts": [
+                    {"name": "data-studeo-dialog-title", "description": "The element that holds the title."},
+                    {"name": "data-studeo-dialog-body", "description": "The element that holds the body."},
+                    {"name": "data-studeo-dialog-footer", "description": "The element that holds the actions."},
+                    {"name": "data-studeo-dialog-close", "description": "The button that closes the dialog. Its accessible name is Close."}
+                ],
+                "states": ["data-studeo-open"]
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "dialog",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Escape", "behavior": "Closes the dialog."},
+                    {"key": "Tab", "behavior": "Moves the focus among the controls of the dialog and never out of it."},
+                    {"key": "Enter", "behavior": "On the close button: closes the dialog."}
+                ],
+                "aria": [
+                    {"attribute": "aria-modal", "when": "While the dialog is open, with the value true."},
+                    {"attribute": "aria-labelledby", "when": "Naming the title."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "Making the dialog modal takes a small script, whether it is open when the page loads or is opened by a button, unless the stack opens it by what the platform provides for that. Closing it, the focus trap and the Escape key then come from the platform. When the dialog closes, the focus returns to what opened it. Without the script an open dialog is not modal: the page behind it can still be used and Escape does nothing, but its close button still works, because it closes the dialog by the platform."},
+            "tokens": ["color-surface", "color-border", "color-overlay", "color-text", "color-focus-ring", "radius-container"],
+            "composes": ["button", "icon"],
+            "messages": ["dialog.close"],
+            "fixtures": [
+                {"name": "default", "description": "An open dialog with a title and a body.", "props": {"open": true}, "slots": {"title": "Delete account", "default": "This cannot be undone."}},
+                {"name": "with-footer", "description": "An open dialog with actions.", "props": {"open": true}, "slots": {"title": "Delete account", "default": "This cannot be undone.", "footer": "Cancel or delete"}},
+                {"name": "closed", "description": "A dialog that is not open.", "props": {}, "slots": {"title": "Delete account", "default": "This cannot be undone."}},
+                {"name": "small", "description": "An open dialog that is narrow.", "props": {"open": true, "size": "sm"}, "slots": {"title": "Delete account", "default": "This cannot be undone."}},
+                {"name": "blur-sm", "description": "An open dialog that blurs the page behind it a little.", "props": {"open": true, "blur": "sm"}, "slots": {"title": "Delete account", "default": "This cannot be undone."}},
+                {"name": "blur-md", "description": "An open dialog that blurs the page behind it more.", "props": {"open": true, "blur": "md"}, "slots": {"title": "Delete account", "default": "This cannot be undone."}}
+            ]
+        },
+        {
+            "name": "toast",
+            "summary": "A short message that appears over the page to confirm something. A message of success or information hides itself after a few seconds.",
+            "status": "draft",
+            "props": [
+                {
+                    "name": "variant",
+                    "type": "enum",
+                    "values": ["info", "success", "warning", "danger"],
+                    "default": "info",
+                    "description": "What the message is about."
+                },
+                {"name": "duration", "type": "integer", "default": 5, "description": "How many seconds a message of success or information stays before it hides itself. Zero keeps it until it is dismissed. It has no effect on warning and danger: they never hide themselves."},
+                {
+                    "name": "icon",
+                    "type": "icon",
+                    "description": "The icon shown before the message. Without it the toast shows the icon of its variant. The slot of the same name replaces it."
+                }
+            ],
+            "slots": [
+                {"name": "default", "description": "The message.", "required": true},
+                {"name": "title", "description": "A short line above the message.", "required": false},
+                {"name": "icon", "description": "Any content in place of the icon before the message.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-toast",
+                "parts": [
+                    {"name": "data-studeo-toast-icon", "description": "The element that holds the icon."},
+                    {"name": "data-studeo-toast-title", "description": "The element that holds the title."},
+                    {"name": "data-studeo-toast-body", "description": "The element that holds the message."},
+                    {"name": "data-studeo-toast-dismiss", "description": "The button that hides the toast. Its accessible name is Dismiss."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "status",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "On the dismiss button: hides the toast."},
+                    {"key": "Space", "behavior": "On the dismiss button: hides the toast."}
+                ],
+                "aria": []
+            },
+            "script": {"need": "required", "reason": "The timer that hides the toast, and its pause while the pointer is over the toast or the focus is inside it, cannot be done by style."},
+            "tokens": [
+                "color-info-subtle",
+                "color-info-text",
+                "color-success-subtle",
+                "color-success-text",
+                "color-warning-subtle",
+                "color-warning-text",
+                "color-danger-subtle",
+                "color-danger-text",
+                "color-focus-ring",
+                "radius-container"
+            ],
+            "composes": ["icon", "button"],
+            "messages": ["toast.dismiss"],
+            "fixtures": [
+                {"name": "success", "description": "A confirmation that hides itself.", "props": {"variant": "success"}, "slots": {"default": "Your changes were saved."}},
+                {"name": "info", "description": "A piece of information that hides itself.", "props": {}, "slots": {"default": "A new version is available."}},
+                {"name": "persistent", "description": "A confirmation that stays until it is dismissed.", "props": {"variant": "success", "duration": 0}, "slots": {"default": "Your changes were saved."}},
+                {"name": "danger", "description": "A message of failure, which never hides itself.", "props": {"variant": "danger"}, "slots": {"default": "Your changes could not be saved."}},
+                {"name": "with-title", "description": "A toast with a title.", "props": {"variant": "success"}, "slots": {"default": "Your changes were saved.", "title": "Saved"}}
+            ]
+        },
+        {
+            "name": "toast-region",
+            "summary": "The place at the bottom end of the page where toasts appear, one after another.",
+            "status": "draft",
+            "props": [
+                {"name": "max", "type": "integer", "default": 3, "description": "The most toasts that show at once. The others wait and appear as room is made."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The toasts.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-toast-region",
+                "parts": [],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "region",
+                "label": "aria-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-live", "when": "Always, with the value polite, so that a toast that appears is announced without interrupting the user. Its accessible name is Notifications."}
+                ]
+            },
+            "script": {"need": "required", "reason": "Showing at most a number of toasts and queueing the others cannot be done by style. A host raises a toast by dispatching the event studeo:toast on the window with a detail that holds variant, title, message and duration; the region makes the toast, so that no stack needs a call of its own. The scenarios cannot express an event, so each UI package tests it itself."},
+            "tokens": [],
+            "composes": ["toast"],
+            "messages": ["toast.notifications"],
+            "fixtures": [
+                {"name": "default", "description": "A region that holds a toast.", "props": {}, "slots": {"default": {"fixture": "toast.success"}}},
+                {"name": "empty", "description": "A region with no toast.", "props": {}, "slots": {}}
+            ]
+        },
+        {
+            "name": "select",
+            "summary": "A control that picks one value from a list of options. The closed control looks the same everywhere; the open list is the platform's.",
+            "status": "draft",
+            "props": [
+                {"name": "variant", "type": "enum", "values": ["outline", "filled"], "default": "outline", "description": "Whether the control is outlined (a border and the fill of a field) or filled (the surface colour, with a border that is clear only against the page: not for a control inside a card)."},
+                {"name": "size", "type": "enum", "values": ["sm", "md", "lg"], "default": "md", "description": "The size of the control.", "measures": [{"value": "sm", "dimension": "height", "length": "1.75rem"}, {"value": "md", "dimension": "height", "length": "2.25rem"}, {"value": "lg", "dimension": "height", "length": "2.75rem"}]},
+                {"name": "options", "type": "list", "required": true, "description": "The options to choose from. Each item is a text or a whole number, which is its own label, or an object with a value and a label."},
+                {"name": "value", "type": "string", "description": "The value of the option that is chosen. When it is left out, the placeholder shows, or else the first option."},
+                {"name": "placeholder", "type": "string", "description": "The text shown while no option is chosen. It is not an option that can be chosen again."},
+                {"name": "label", "type": "string", "description": "The compact form: a label, which builds the field around the control."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that helps to choose."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the choice is refused. It also marks the control as invalid."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be changed or focused."},
+                {"name": "loading", "type": "boolean", "default": false, "description": "The control shows that something is in progress."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-select",
+                "parts": [
+                    {"name": "data-studeo-select-control", "description": "The native element that holds the choice."},
+                    {"name": "data-studeo-select-chevron", "description": "The icon at the end of the control that shows that a list opens."},
+                    {"name": "data-studeo-select-error", "description": "The element that holds the error message of the compact form."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-select-control",
+            "accessibility": {
+                "role": "combobox",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Space", "behavior": "Opens the list of options."},
+                    {"key": "ArrowDown or ArrowUp", "behavior": "Moves to the next or the previous option."}
+                ],
+                "aria": [
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint and the error that are showing."},
+                    {"attribute": "aria-busy", "when": "On the control, while it is loading."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-surface", "color-border-strong", "color-field", "color-text", "color-text-muted", "color-focus-ring", "color-danger-text", "radius-control"],
+            "composes": ["field", "label", "error", "icon"],
+            "fixtures": [
+                {"name": "default", "description": "A labelled select with options that have labels.", "props": {"label": "Role", "options": [{"value": "admin", "label": "Administrator"}, {"value": "editor", "label": "Editor"}, {"value": "viewer", "label": "Viewer"}]}, "slots": {}},
+                {"name": "chosen", "description": "A select with one option chosen.", "props": {"label": "Role", "value": "editor", "options": [{"value": "admin", "label": "Administrator"}, {"value": "editor", "label": "Editor"}, {"value": "viewer", "label": "Viewer"}]}, "slots": {}},
+                {"name": "plain", "description": "A select whose options are whole numbers.", "props": {"label": "Rows per page", "value": "25", "options": [10, 25, 50, 100]}, "slots": {}},
+                {"name": "placeholder", "description": "A select with a placeholder and no choice.", "props": {"label": "Role", "placeholder": "Choose a role", "options": ["Administrator", "Editor", "Viewer"]}, "slots": {}},
+                {"name": "hint", "description": "A select with a hint.", "props": {"label": "Role", "hint": "What the person may do.", "options": ["Administrator", "Editor", "Viewer"]}, "slots": {}},
+                {"name": "invalid", "description": "A select whose choice is refused.", "props": {"label": "Role", "error": "Choose a role.", "options": ["Administrator", "Editor", "Viewer"]}, "slots": {}},
+                {"name": "disabled", "description": "A select that is switched off.", "props": {"label": "Role", "disabled": true, "options": ["Administrator", "Editor", "Viewer"]}, "slots": {}},
+                {"name": "loading", "description": "A select while something is in progress.", "props": {"label": "Role", "loading": true, "options": ["Administrator", "Editor", "Viewer"]}, "slots": {}},
+                {"name": "bare", "description": "A control with no label of its own, to be placed in a field.", "props": {"options": ["Administrator", "Editor", "Viewer"]}, "slots": {}}
+            ]
+        },
+        {
+            "name": "pagination",
+            "summary": "The way through the pages of a list that the server pages: a line that says where the user is, a choice of the page size and the controls to the first, the previous, the next and the last page.",
+            "status": "draft",
+            "props": [
+                {"name": "current-page", "type": "integer", "default": 1, "description": "The page shown (current_page of the answer)."},
+                {"name": "last-page", "type": "integer", "default": 1, "description": "The last page (last_page of the answer)."},
+                {"name": "per-page", "type": "integer", "default": 25, "description": "The number of rows on a page (per_page of the answer)."},
+                {"name": "per-page-options", "type": "list", "default": [10, 25, 50, 100], "description": "The page sizes that the server accepts, as whole numbers. They fill the choice of the page size. When it is left out, the sizes are 10, 25, 50 and 100. An empty list hides the choice."},
+                {"name": "total", "type": "integer", "default": 0, "description": "The number of rows in all pages (total of the answer)."},
+                {"name": "first-url", "type": "url", "description": "The address of the first page (first of the links of the answer). Left out when there is none."},
+                {"name": "last-url", "type": "url", "description": "The address of the last page. Left out when there is none."},
+                {"name": "previous-url", "type": "url", "description": "The address of the previous page. Left out when there is none."},
+                {"name": "next-url", "type": "url", "description": "The address of the next page. Left out when there is none."},
+                {"name": "form", "type": "string", "description": "The id of a form that the choice of the page size belongs to, so that it is sent with the other fields of that form. Without it, the pagination makes a form of its own that sends the choice by the method get, with the fields that the slot hidden holds."}
+            ],
+            "slots": [
+                {"name": "hidden", "description": "Hidden fields that the form of the pagination sends with the page size, such as the search and the sort that are in force, so that a change of the page size keeps them. Not used when the prop form is given.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-pagination",
+                "parts": [
+                    {"name": "data-studeo-pagination-summary", "description": "The line that says how many rows there are and which page is shown, as: 60 results, page 1 of 3."},
+                    {"name": "data-studeo-pagination-per-page", "description": "The choice of how many rows a page holds. Its accessible name is Rows per page. It is a select. It is sent under the name per_page, and it offers the sizes of the prop per-page-options. It is left out when that list is empty."},
+                    {"name": "data-studeo-pagination-first", "description": "The control to the first page: a link, or a disabled link while there is no such page. Its accessible name is First page.", "states": ["data-studeo-disabled"]},
+                    {"name": "data-studeo-pagination-previous", "description": "The control to the previous page: a link, or a disabled link while there is no such page. Its accessible name is Previous page.", "states": ["data-studeo-disabled"]},
+                    {"name": "data-studeo-pagination-next", "description": "The control to the next page: a link, or a disabled link while there is no such page. Its accessible name is Next page.", "states": ["data-studeo-disabled"]},
+                    {"name": "data-studeo-pagination-last", "description": "The control to the last page: a link, or a disabled link while there is no such page. Its accessible name is Last page.", "states": ["data-studeo-disabled"]}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "navigation",
+                "label": "aria-label",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "On a paging control that has an address: follows it."}
+                ],
+                "aria": [
+                    {"attribute": "aria-live", "when": "On the summary, with the value polite, so that a change of page is announced."},
+                    {"attribute": "aria-disabled", "when": "On a paging control that has no address: it is not a link and it carries the disabled state."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The pages are links and the page size is a form, so the pagination works without script. Sending a new page size at once, when it is chosen, takes a small script."},
+            "tokens": ["color-text-muted"],
+            "composes": ["select", "link"],
+            "messages": ["pagination.pagination", "pagination.per-page", "pagination.summary", "pagination.first", "pagination.previous", "pagination.next", "pagination.last", "pagination.first-short", "pagination.previous-short", "pagination.next-short", "pagination.last-short"],
+            "fixtures": [
+                {"name": "default", "description": "The first of three pages.", "props": {"current-page": 1, "last-page": 3, "per-page": 25, "total": 60, "last-url": "/users?page=3", "next-url": "/users?page=2"}, "slots": {}},
+                {"name": "last-page", "description": "The last of three pages.", "props": {"current-page": 3, "last-page": 3, "per-page": 25, "total": 60, "first-url": "/users?page=1", "previous-url": "/users?page=2"}, "slots": {}},
+                {"name": "sizes", "description": "A list that offers its own page sizes.", "props": {"per-page": 20, "per-page-options": [10, 20, 40], "total": 60, "last-page": 3, "next-url": "/users?page=2", "last-url": "/users?page=3"}, "slots": {}},
+                {"name": "without-sizes", "description": "A list whose page size is fixed: the choice is not shown.", "props": {"per-page-options": [], "total": 60, "last-page": 3, "next-url": "/users?page=2", "last-url": "/users?page=3"}, "slots": {}},
+                {"name": "shared-form", "description": "A pagination whose page size is sent with the fields of a form that stands elsewhere.", "props": {"form": "users-filter", "total": 60, "last-page": 3, "next-url": "/users?page=2", "last-url": "/users?page=3"}, "slots": {}}
+            ]
+        },
+        {
+            "name": "textarea",
+            "summary": "A control for text of several lines.",
+            "status": "draft",
+            "props": [
+                {"name": "variant", "type": "enum", "values": ["outline", "filled"], "default": "outline", "description": "Whether the control is outlined (a border and the fill of a field) or filled (the surface colour, with a border that is clear only against the page: not for a control inside a card)."},
+                {"name": "rows", "type": "integer", "default": 3, "description": "The number of lines that the control shows before it scrolls, or grows."},
+                {"name": "max-rows", "type": "integer", "default": 12, "description": "The number of lines that a growing control reaches before it scrolls. Used only with grow."},
+                {"name": "grow", "type": "boolean", "default": false, "description": "The control grows with the text, up to max-rows, where the platform lets it."},
+                {"name": "maxlength", "type": "integer", "description": "The most characters that the control takes."},
+                {"name": "counter", "type": "boolean", "default": false, "description": "Shows how many characters are used out of maxlength, under the control. Needs maxlength."},
+                {"name": "label", "type": "string", "description": "The compact form: a label, which builds the field around the control."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that helps to fill the control in."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the value is refused. It also marks the control as invalid."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be changed or focused."},
+                {"name": "readonly", "type": "boolean", "default": false, "description": "The text can be read and selected but not changed."},
+                {"name": "loading", "type": "boolean", "default": false, "description": "The control shows that something is in progress."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The text that the control holds at first.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-textarea",
+                "parts": [
+                    {"name": "data-studeo-textarea-control", "description": "The element that takes the text."},
+                    {"name": "data-studeo-textarea-counter", "description": "The line under the control that says how many characters are used out of the limit, as: 12 of 200."},
+                    {"name": "data-studeo-textarea-error", "description": "The element that holds the error message of the compact form."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-readonly", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-textarea-control",
+            "accessibility": {
+                "role": "textbox",
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Starts a new line."}
+                ],
+                "aria": [
+                    {"attribute": "aria-invalid", "when": "On the control, while the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint, the counter and the error that are showing."},
+                    {"attribute": "aria-busy", "when": "On the control, while it is loading."},
+                    {"attribute": "aria-multiline", "when": "On the control, with the value true."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The control and its growth need no script. The counter follows the text by a small script; without it the counter shows the limit only."},
+            "tokens": ["color-surface", "color-border-strong", "color-field", "color-text", "color-text-muted", "color-focus-ring", "color-danger-text", "radius-control"],
+            "composes": ["field", "label", "error"],
+            "messages": ["textarea.counter", "textarea.limit"],
+            "fixtures": [
+                {"name": "default", "description": "A labelled textarea.", "props": {"label": "About you"}, "slots": {}},
+                {"name": "filled", "description": "A textarea of the filled variant.", "props": {"label": "About you", "variant": "filled"}, "slots": {}},
+                {"name": "rows", "description": "A tall textarea.", "props": {"label": "Notes", "rows": 6}, "slots": {}},
+                {"name": "grow", "description": "A textarea that grows with its text.", "props": {"label": "Notes", "grow": true, "max-rows": 8}, "slots": {"default": "One line."}},
+                {"name": "counter", "description": "A textarea that counts its characters.", "props": {"label": "About you", "maxlength": 200, "counter": true}, "slots": {"default": "Writes about trains."}},
+                {"name": "counter-empty", "description": "A textarea that counts its characters and holds no text yet: the counter says the limit.", "props": {"label": "About you", "maxlength": 200, "counter": true}, "slots": {}},
+                {"name": "hint", "description": "A textarea with a hint.", "props": {"label": "About you", "hint": "A few words that others see."}, "slots": {}},
+                {"name": "invalid", "description": "A textarea whose value is refused.", "props": {"label": "About you", "error": "This is too long."}, "slots": {}},
+                {"name": "disabled", "description": "A textarea that is switched off.", "props": {"label": "About you", "disabled": true}, "slots": {}},
+                {"name": "readonly", "description": "A textarea that can be read but not changed.", "props": {"label": "About you", "readonly": true}, "slots": {"default": "Writes about trains."}},
+                {"name": "loading", "description": "A textarea while something is in progress.", "props": {"label": "About you", "loading": true}, "slots": {}},
+                {"name": "bare", "description": "A control with no label of its own, to be placed in a field.", "props": {}, "slots": {}}
+            ]
+        },
+        {
+            "name": "avatar",
+            "summary": "The picture of a person, or the initials of the name when there is no picture or it does not load.",
+            "status": "draft",
+            "props": [
+                {"name": "src", "type": "url", "description": "The address of the picture. Left out, the initials are shown."},
+                {"name": "srcset", "type": "string", "description": "The pictures of other widths, as the platform names them, for the sharper screens."},
+                {"name": "name", "type": "string", "required": true, "description": "The name of the person. The initials come from its first and its last word, and it is the accessible name of the avatar."},
+                {"name": "size", "type": "enum", "values": ["xs", "sm", "md", "lg", "xl"], "default": "md", "description": "The width and the height of the avatar.", "measures": [{"value": "xs", "dimension": "size", "length": "1.5rem"}, {"value": "sm", "dimension": "size", "length": "2rem"}, {"value": "md", "dimension": "size", "length": "2.5rem"}, {"value": "lg", "dimension": "size", "length": "4rem"}, {"value": "xl", "dimension": "size", "length": "6rem"}]},
+                {"name": "shape", "type": "enum", "values": ["circle", "square"], "default": "circle", "description": "Whether the avatar is a circle or a square with the corners of a control."},
+                {"name": "decorative", "type": "boolean", "default": false, "description": "The avatar adds nothing to the name that stands beside it, so assistive technology skips it."}
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-avatar",
+                "parts": [
+                    {"name": "data-studeo-avatar-image", "description": "The picture. It lies over the initials, so that the initials show when there is no picture or it does not load."},
+                    {"name": "data-studeo-avatar-initials", "description": "The initials of the name, up to two letters, in capitals."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "img",
+                "label": "aria-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-hidden", "when": "On the root, with the value true, while the avatar is decorative."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-accent", "color-accent-foreground", "radius-control"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "An avatar with a picture.", "props": {"name": "Ada Lovelace", "src": "/avatars/ada.png"}, "slots": {}},
+                {"name": "initials", "description": "An avatar with no picture: the initials of the name.", "props": {"name": "Ada Lovelace"}, "slots": {}},
+                {"name": "one-word", "description": "A name of one word has one letter.", "props": {"name": "Ada"}, "slots": {}},
+                {"name": "square", "description": "An avatar with the corners of a control.", "props": {"name": "Ada Lovelace", "shape": "square"}, "slots": {}},
+                {"name": "large", "description": "An avatar of the largest size.", "props": {"name": "Ada Lovelace", "size": "xl"}, "slots": {}},
+                {"name": "small", "description": "An avatar of the smallest size.", "props": {"name": "Ada Lovelace", "size": "xs"}, "slots": {}},
+                {"name": "decorative", "description": "An avatar beside a name, which assistive technology skips.", "props": {"name": "Ada Lovelace", "decorative": true}, "slots": {}}
+            ]
+        },
+        {
+            "name": "badge",
+            "summary": "A small label that says what state or kind something is in, such as the status of an account.",
+            "status": "draft",
+            "props": [
+                {"name": "variant", "type": "enum", "values": ["neutral", "accent", "info", "success", "warning", "danger"], "default": "neutral", "description": "What the label is about: nothing in particular, the brand or one of the four kinds of message."},
+                {"name": "size", "type": "enum", "values": ["sm", "md"], "default": "md", "description": "The height of the label.", "measures": [{"value": "sm", "dimension": "height", "length": "1.25rem"}, {"value": "md", "dimension": "height", "length": "1.5rem"}]},
+                {"name": "icon", "type": "icon", "description": "The icon shown before the text. The slot of the same name replaces it."},
+                {"name": "dot", "type": "boolean", "default": false, "description": "Shows a small filled circle before the text, in the colour of the text."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The words of the label. They carry the meaning, so the colour never stands alone.", "required": true},
+                {"name": "icon", "description": "Any content in place of the icon before the text.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-badge",
+                "parts": [
+                    {"name": "data-studeo-badge-icon", "description": "The element that holds the icon."},
+                    {"name": "data-studeo-badge-dot", "description": "The small circle before the text."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "none",
+                "label": "content",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-field", "color-text-muted", "color-accent-subtle", "color-accent-text", "color-info-subtle", "color-info-text", "color-success-subtle", "color-success-text", "color-warning-subtle", "color-warning-text", "color-danger-subtle", "color-danger-text", "radius-pill"],
+            "composes": ["icon"],
+            "fixtures": [
+                {"name": "default", "description": "A neutral label.", "props": {}, "slots": {"default": "Member"}},
+                {"name": "accent", "description": "A label in the colour of the brand.", "props": {"variant": "accent"}, "slots": {"default": "Administrator"}},
+                {"name": "info", "description": "A label about something to know.", "props": {"variant": "info"}, "slots": {"default": "Invited"}},
+                {"name": "success", "description": "A label about something that is well.", "props": {"variant": "success"}, "slots": {"default": "Active"}},
+                {"name": "warning", "description": "A label about something that asks for care.", "props": {"variant": "warning"}, "slots": {"default": "Unverified"}},
+                {"name": "danger", "description": "A label about something that is wrong.", "props": {"variant": "danger"}, "slots": {"default": "Suspended"}},
+                {"name": "dot", "description": "A label with a dot before the text.", "props": {"variant": "success", "dot": true}, "slots": {"default": "Active"}},
+                {"name": "with-icon", "description": "A label with an icon before the text.", "props": {"variant": "warning", "icon": "warning"}, "slots": {"default": "Unverified"}},
+                {"name": "small", "description": "A label of the smaller height.", "props": {"size": "sm"}, "slots": {"default": "Member"}}
+            ]
+        },
+        {
+            "name": "menu",
+            "summary": "A button that opens a short list of actions and places to go. It closes again when the user picks one, presses Escape or goes elsewhere.",
+            "status": "draft",
+            "props": [
+                {"name": "trigger-label", "type": "string", "required": true, "description": "The accessible name of the button that opens the menu. It is required because the content of the button is often only a picture."},
+                {"name": "trigger-id", "type": "string", "description": "The id of the button. The implementation makes one when it is left out."},
+                {"name": "panel-id", "type": "string", "description": "The id of the list that opens. The implementation makes one when it is left out."},
+                {"name": "sheet", "type": "enum", "values": ["none", "phone"], "default": "none", "description": "Whether the list is a small list under the button on every width, or, on a window narrower than the medium width of the kit (48rem), a sheet that is as wide as the window and goes down to its bottom. How it is drawn is the business of the implementation."},
+                {"name": "trigger-class", "type": "class", "description": "Classes for the button, merged with its own. The author's classes win over them."},
+                {"name": "panel-class", "type": "class", "description": "Classes for the list that opens, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "trigger", "description": "What the button shows, such as a picture or a word.", "required": true},
+                {"name": "default", "description": "The items, and the separators between them. A form that holds an item that submits is allowed among them.", "required": false},
+                {"name": "heading", "description": "Text above the items that is not an item, such as the name of the person.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-menu",
+                "parts": [
+                    {"name": "data-studeo-menu-trigger", "description": "The button that opens the menu. It is the place the list hangs from, and the focus returns to it when the list closes."},
+                    {"name": "data-studeo-menu-panel", "description": "The list that opens. It is shown above the page, under the button and ending where the button ends, or above the button when there is no room below."},
+                    {"name": "data-studeo-menu-heading", "description": "The element that holds the heading. It is left out when there is none."}
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "menu",
+                "label": "aria-label",
+                "keyboard": [
+                    {"key": "Enter, Space or ArrowDown", "behavior": "On the button: opens the list and puts the focus on its first item."},
+                    {"key": "ArrowDown", "behavior": "In the list: moves the focus to the next item."},
+                    {"key": "ArrowUp", "behavior": "In the list: moves the focus to the previous item."},
+                    {"key": "Home", "behavior": "In the list: moves the focus to the first item."},
+                    {"key": "End", "behavior": "In the list: moves the focus to the last item."},
+                    {"key": "Escape", "behavior": "Closes the list and puts the focus back on the button."},
+                    {"key": "Tab", "behavior": "Closes the list and moves the focus on."}
+                ],
+                "aria": [
+                    {"attribute": "aria-haspopup", "when": "On the button, with the value menu."},
+                    {"attribute": "aria-expanded", "when": "On the button: true while the list is open, false while it is closed."},
+                    {"attribute": "aria-labelledby", "when": "On the list, naming the button."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The platform opens and closes the list and returns the focus to the button when it closes, and the Escape key and a click outside close it, so without script the menu opens, its items are reached with the Tab key and it closes. Putting the focus on the first item when the list opens, and moving it between the items with the arrow keys, Home and End, takes a small script."},
+            "tokens": ["color-surface", "color-border", "color-text", "color-text-muted", "color-focus-ring", "radius-container"],
+            "composes": ["menu-item", "menu-separator"],
+            "fixtures": [
+                {"name": "bare", "description": "A menu with no item: the place where an item or a separator is shown by itself.", "props": {"trigger-label": "Account"}, "slots": {"trigger": "Ada"}},
+                {"name": "default", "description": "A menu with three links.", "props": {"trigger-label": "Account"}, "slots": {"trigger": "Ada", "default": [{"fixture": "menu-item.link"}, {"fixture": "menu-item.current"}, {"fixture": "menu-item.second"}]}},
+                {"name": "with-heading", "description": "A menu with a heading above its items.", "props": {"trigger-label": "Account"}, "slots": {"trigger": "Ada", "heading": "Ada Lovelace", "default": [{"fixture": "menu-item.link"}, {"fixture": "menu-item.current"}]}},
+                {"name": "with-actions", "description": "A menu with a link, a separator and an item that is a button.", "props": {"trigger-label": "Account"}, "slots": {"trigger": "Ada", "default": [{"fixture": "menu-item.link"}, {"fixture": "menu-separator.default"}, {"fixture": "menu-item.button"}]}},
+                {"name": "sheet-phone", "description": "A menu that is a sheet on a narrow window.", "props": {"trigger-label": "Account", "sheet": "phone"}, "slots": {"trigger": "Ada", "default": [{"fixture": "menu-item.link"}, {"fixture": "menu-item.current"}]}}
+            ]
+        },
+        {
+            "name": "menu-item",
+            "summary": "One choice of a menu: a link to another place, or a button that does something.",
+            "status": "draft",
+            "props": [
+                {"name": "href", "type": "url", "description": "The address. With an address the item is a link; without one it is a button. The addresses that a link uses are those of the link component."},
+                {"name": "type", "type": "enum", "values": ["button", "submit"], "default": "button", "description": "What a button does: nothing but run its action, or submit the form that holds it. Not used by a link."},
+                {"name": "current", "type": "boolean", "default": false, "description": "The item stands for the place the user is in: it is marked as the current page."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The item cannot be used. It is shown subdued, it does nothing and the arrow keys skip it."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The text of the item.", "required": true}
+            ],
+            "attributes": {
+                "root": "data-studeo-menu-item",
+                "parts": [
+
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "menuitem",
+                "label": "content",
+                "keyboard": [
+                    {"key": "Enter", "behavior": "Follows the link, or runs the action of the button."},
+                    {"key": "Space", "behavior": "On a button: runs its action."}
+                ],
+                "aria": [
+                    {"attribute": "aria-current", "when": "While the item is the current place. The value is page."},
+                    {"attribute": "aria-disabled", "when": "While the item is disabled, with the value true."}
+                ]
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-text", "color-accent-subtle", "color-focus-ring", "radius-control"],
+            "composes": [],
+            "fixtures": [
+                {"name": "link", "description": "An item that goes to another place.", "props": {"href": "/profile"}, "slots": {"default": "Profile"}, "in": {"fixture": "menu.bare", "slot": "default"}},
+                {"name": "current", "description": "The item of the place the user is in.", "props": {"href": "/settings", "current": true}, "slots": {"default": "Settings"}, "in": {"fixture": "menu.bare", "slot": "default"}},
+                {"name": "second", "description": "A second link.", "props": {"href": "/security"}, "slots": {"default": "Security"}, "in": {"fixture": "menu.bare", "slot": "default"}},
+                {"name": "button", "description": "An item that is a button.", "props": {"type": "submit"}, "slots": {"default": "Sign out"}, "in": {"fixture": "menu.bare", "slot": "default"}},
+                {"name": "disabled", "description": "An item that cannot be used.", "props": {"href": "/billing", "disabled": true}, "slots": {"default": "Billing"}, "in": {"fixture": "menu.bare", "slot": "default"}}
+            ]
+        },
+        {
+            "name": "menu-separator",
+            "summary": "A line between two groups of items of a menu.",
+            "status": "draft",
+            "props": [
+
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-menu-separator",
+                "parts": [
+
+                ],
+                "states": []
+            },
+            "attributesTarget": "root",
+            "accessibility": {
+                "role": "separator",
+                "label": "none",
+                "keyboard": [],
+                "aria": []
+            },
+            "script": {"need": "none", "reason": null},
+            "tokens": ["color-border"],
+            "composes": [],
+            "fixtures": [
+                {"name": "default", "description": "A line between two groups.", "props": {}, "slots": {}, "in": {"fixture": "menu.bare", "slot": "default"}}
+            ]
+        },
+        {
+            "name": "file-input",
+            "summary": "A control that takes files from the user: a place to click or to drop files on, the list of what was chosen, and the refusal of a file that is not allowed, before anything is sent.",
+            "status": "draft",
+            "props": [
+                {"name": "name", "type": "string", "description": "The name under which the files are sent with the form."},
+                {"name": "accept", "type": "string", "description": "The kinds of file that are allowed: a list of types and extensions, separated by commas, as the platform writes them (image/png, .pdf, image/*). A file of another kind is refused. Without it every kind is allowed."},
+                {"name": "multiple", "type": "boolean", "default": false, "description": "The control takes more than one file. Files that are chosen again are added to those already chosen. Without it a new file replaces the old one."},
+                {"name": "max-size", "type": "integer", "description": "The most bytes that one file may have. A larger file is refused. In the words of a refusal the size is written in megabytes, with one decimal and no trailing zero (1 MB, 1.5 MB), counted as 1048576 bytes to the megabyte and rounded up, and, below one megabyte, in whole kilobytes of 1024 bytes, rounded up (320 KB)."},
+                {"name": "max-files", "type": "integer", "description": "The most files that the control holds. Files beyond it are refused. Used only with multiple."},
+                {"name": "label", "type": "string", "description": "The compact form: a label, which builds the field around the control."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that helps to choose the files."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why what was chosen is refused, when the host is the one that refuses it. It also marks the control as invalid."},
+                {"name": "progress", "type": "integer", "description": "How far the sending of the files has come, from 0 to 100. The host sets it while it sends; without it nothing is shown. While it is below 100 the files cannot be removed."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be used."},
+                {"name": "control-class", "type": "class", "description": "Classes for the element that does the work, merged with its own. The author's classes win over them."},
+                {"name": "zone-class", "type": "class", "description": "Classes for the place that is clicked or dropped on, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [
+                {"name": "default", "description": "The words in the place that is clicked or dropped on, in place of the words of the component.", "required": false}
+            ],
+            "attributes": {
+                "root": "data-studeo-file-input",
+                "parts": [
+                    {"name": "data-studeo-file-input-zone", "description": "The place that is clicked, or that files are dropped on, and that shows the words. It is the label of the control, so that a click on it opens the dialog that chooses files."},
+                    {"name": "data-studeo-file-input-control", "description": "The element that takes the files."},
+                    {"name": "data-studeo-file-input-list", "description": "The list of the files that were chosen. It is left out while there are none."},
+                    {"name": "data-studeo-file-input-item", "description": "One file of the list, with its name and its size, or the file that was refused."},
+                    {"name": "data-studeo-file-input-remove", "description": "The button of a file that takes it out of the list. Its accessible name says which file."},
+                    {"name": "data-studeo-file-input-item-error", "description": "The reason why a file was refused: its kind, its size or the number of files. A file that is refused is listed with its reason and is not sent. The reason is announced as an alert."},
+                    {"name": "data-studeo-file-input-progress", "description": "The bar that shows how far the sending has come. It is left out while there is no progress."},
+                    {"name": "data-studeo-file-input-error", "description": "The element that holds the error message of the compact form."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-loading", "data-studeo-dragging"]
+            },
+            "attributesTarget": "data-studeo-file-input-control",
+            "accessibility": {
+                "role": null,
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "Enter or Space", "behavior": "On the place that is clicked: opens the dialog that chooses files."},
+                    {"key": "Enter or Space", "behavior": "On the button that removes a file: takes the file out of the list."}
+                ],
+                "aria": [
+                    {"attribute": "aria-invalid", "when": "On the control, while a file is refused or the error is showing."},
+                    {"attribute": "aria-describedby", "when": "On the control, naming the hint, the reasons of the refused files and the error that are showing."},
+                    {"attribute": "aria-valuenow", "when": "On the bar of the progress, with how far the sending has come, from 0 to 100. The bar has the role progressbar and a name from the words of the progress."}
+                ]
+            },
+            "script": {"need": "optional", "reason": "The control opens the dialog that chooses files, and the form sends what was chosen, without script. The list of the chosen files, the refusal of a file by its kind, its size or the number of files before anything is sent, the removal of a file, the state while files are dragged over the place, and the progress bar need a small script; a file that is dropped on the place is taken only by the script."},
+            "tokens": ["color-surface", "color-field", "color-border-strong", "color-accent-subtle", "color-text", "color-text-muted", "color-danger-text", "color-focus-ring", "radius-container", "radius-control"],
+            "composes": ["field", "label", "error", "button", "icon"],
+            "messages": ["file-input.drop", "file-input.drop-single", "file-input.remove", "file-input.too-large", "file-input.wrong-type", "file-input.too-many", "file-input.progress"],
+            "fixtures": [
+                {"name": "default", "description": "A control for one file.", "props": {"label": "Attachment"}, "slots": {}},
+                {"name": "multiple", "description": "A control for several files.", "props": {"label": "Attachments", "multiple": true}, "slots": {}},
+                {"name": "images-only", "description": "A control that allows images only.", "props": {"label": "Picture", "accept": "image/*"}, "slots": {}},
+                {"name": "limited", "description": "A control for at most two images of no more than one megabyte each.", "props": {"label": "Pictures", "multiple": true, "accept": "image/*", "max-size": 1048576, "max-files": 2}, "slots": {}},
+                {"name": "uploading", "description": "A control whose files are being sent.", "props": {"label": "Attachment", "progress": 40}, "slots": {}},
+                {"name": "invalid", "description": "A control whose files are refused by the host.", "props": {"label": "Attachment", "error": "The file could not be saved."}, "slots": {}},
+                {"name": "disabled", "description": "A control that cannot be used.", "props": {"label": "Attachment", "disabled": true}, "slots": {}},
+                {"name": "custom-words", "description": "A control with its own words in the place that is clicked.", "props": {"label": "Attachment"}, "slots": {"default": "Add your file"}}
+            ]
+        },
+        {
+            "name": "image-crop",
+            "summary": "A control that takes a picture from the user, lets the user choose the part of it to keep by moving and scaling it behind a frame of the shape that is asked for, and gives the host that part as a file of the size that is asked for.",
+            "status": "draft",
+            "props": [
+                {"name": "output-width", "type": "integer", "required": true, "description": "The width in pixels of the file that the control makes. With the height it sets the shape of the frame: the frame has the ratio of the width to the height. It is the most that the file has: a part of the picture that has fewer pixels is not made larger."},
+                {"name": "output-height", "type": "integer", "required": true, "description": "The height in pixels of the file that the control makes."},
+                {"name": "type", "type": "enum", "values": ["jpeg", "png"], "default": "jpeg", "description": "The kind of file that the control makes. A jpeg has no transparency: the picture is put on white first."},
+                {"name": "quality", "type": "integer", "default": 92, "description": "How much of the detail a jpeg keeps, from 50 to 100. It is not used for a png."},
+                {"name": "max-zoom", "type": "integer", "default": 4, "description": "How many times larger than the smallest scale that covers the frame the picture may be made. The picture is also never made so large that the part inside the frame has fewer pixels than the file to make, unless the picture itself has fewer."},
+                {"name": "accept", "type": "string", "default": "image/jpeg,image/png,image/webp,image/gif", "description": "The kinds of file that can be chosen, written as the accept of the file input. A file that the browser cannot read as a picture is refused with its own message."},
+                {"name": "max-size", "type": "integer", "description": "The most bytes that the chosen picture may have, written as in the file input. A larger one is refused."},
+                {"name": "name", "type": "string", "description": "The name under which the file that is made is sent with the form."},
+                {"name": "label", "type": "string", "description": "The compact form: a label, which builds the field around the chooser."},
+                {"name": "hint", "type": "string", "description": "The compact form: a line that helps to choose the picture."},
+                {"name": "error", "type": "string", "description": "The compact form: the message that says why the file is refused, when the host is the one that refuses it. It also marks the control as invalid."},
+                {"name": "progress", "type": "integer", "description": "How far the sending of the file that was made has come, from 0 to 100. The host sets it while it sends; without it nothing is shown. While it is below 100 the control is loading and its buttons cannot be used."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be used."},
+                {"name": "control-class", "type": "class", "description": "Classes for the file input that holds the file that is made, merged with its own. The author's classes win over them."},
+                {"name": "stage-class", "type": "class", "description": "Classes for the area that shows the picture and the frame, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-image-crop",
+                "parts": [
+                    {"name": "data-studeo-image-crop-file", "description": "The element that holds the chooser, a file input. It is shown until a picture is chosen, and again when the user chooses another. Its words are those of choosing a picture."},
+                    {"name": "data-studeo-image-crop-stage", "description": "The area that shows the picture and, over it, the frame; the part of the picture outside the frame is dimmed. It is hidden until a picture is chosen. It has the role group, takes the focus, and is named from the words of the crop area. The picture is moved by dragging it with a pointer, and a wheel over the area scales it, a pinch of two pointers scales and moves it. The picture always covers the frame."},
+                    {"name": "data-studeo-image-crop-zoom", "description": "The slider that scales the picture. At its smallest the picture just covers the frame; at its largest it has the scale that the zoom limit and the quality guard allow."},
+                    {"name": "data-studeo-image-crop-zoom-in", "description": "The button that scales the picture up by a tenth."},
+                    {"name": "data-studeo-image-crop-zoom-out", "description": "The button that scales the picture down by a tenth."},
+                    {"name": "data-studeo-image-crop-submit", "description": "The button that keeps the part of the picture that is inside the frame: it makes the file and puts it in the file input of the control. It does not send a form. The user may move the picture and press it again, and the new file replaces the old one."},
+                    {"name": "data-studeo-image-crop-change", "description": "The button that goes back to the chooser and takes the file that was made away."},
+                    {"name": "data-studeo-image-crop-status", "description": "The line that says that the file was made. It is announced politely."},
+                    {"name": "data-studeo-image-crop-error", "description": "The element that holds the reason why a chosen file could not be used as a picture. It is announced as an alert."},
+                    {"name": "data-studeo-image-crop-control", "description": "The file input that holds the file that was made, and only that file: the picture that the user chose is never in it. It carries the name and the attributes that the author writes on the component. Without script it is shown as an ordinary file input, so that the server receives the picture as it is."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-image-crop-control",
+            "accessibility": {
+                "role": null,
+                "label": "associated-label",
+                "keyboard": [
+                    {"key": "ArrowLeft, ArrowRight, ArrowUp, ArrowDown", "behavior": "On the area: moves the picture one twentieth of the frame in that direction, as a drag that way would. The picture stays covering the frame."},
+                    {"key": "Shift with an arrow key", "behavior": "On the area: moves the picture one fifth of the frame."},
+                    {"key": "Plus or Equal", "behavior": "On the area: scales the picture up by a tenth."},
+                    {"key": "Minus", "behavior": "On the area: scales the picture down by a tenth."},
+                    {"key": "0 or Home", "behavior": "On the area: puts the picture back at the smallest scale that covers the frame, in the middle."},
+                    {"key": "Enter", "behavior": "On the area: keeps the part of the picture that is inside the frame, as the submit button does."},
+                    {"key": "Arrow keys, Home and End", "behavior": "On the zoom slider: scale the picture, as a slider does."}
+                ],
+                "aria": [
+                    {"attribute": "aria-describedby", "when": "On the area, naming the line that says which keys move and scale the picture."},
+                    {"attribute": "aria-valuetext", "when": "On the zoom slider, with the scale as a percentage of the smallest scale that covers the frame, such as 150%."},
+                    {"attribute": "aria-valuenow", "when": "On the bar of the progress, with how far the sending has come, from 0 to 100. The bar has the role progressbar and a name from the words of the progress, and is shown while there is progress."},
+                    {"attribute": "aria-busy", "when": "On the root: true while the control reads a chosen picture and while it makes the file, and false while it is idle. Reading a large picture takes time, and a step of a scenario ends when the control is no longer busy."}
+                ]
+            },
+            "script": {"need": "required", "reason": "Choosing the part of the picture, scaling it and making the file are done in the browser, so the component cannot do its job without script. Without it only the file input that carries the name is shown, and the server receives the picture as it was chosen."},
+            "tokens": ["color-surface", "color-overlay", "color-text-muted", "color-danger-text", "color-focus-ring", "radius-container"],
+            "composes": ["file-input", "button", "icon", "error"],
+            "messages": ["image-crop.choose", "image-crop.stage", "image-crop.keys", "image-crop.zoom", "image-crop.zoom-in", "image-crop.zoom-out", "image-crop.submit", "image-crop.change", "image-crop.done", "image-crop.unreadable", "image-crop.progress"],
+            "fixtures": [
+                {"name": "square", "description": "A picture to crop to a square of 100 pixels.", "props": {"label": "Picture", "output-width": 100, "output-height": 100}, "slots": {}},
+                {"name": "banner", "description": "A picture to crop to a wide frame of 300 by 100 pixels.", "props": {"label": "Banner", "output-width": 300, "output-height": 100}, "slots": {}},
+                {"name": "png", "description": "A square that is made as a png.", "props": {"label": "Picture", "output-width": 100, "output-height": 100, "type": "png"}, "slots": {}},
+                {"name": "limited-zoom", "description": "A square whose picture is scaled at most twice.", "props": {"label": "Picture", "output-width": 100, "output-height": 100, "max-zoom": 2}, "slots": {}},
+                {"name": "disabled", "description": "A control that cannot be used.", "props": {"label": "Picture", "output-width": 100, "output-height": 100, "disabled": true}, "slots": {}},
+                {"name": "sending", "description": "A control whose file is being sent.", "props": {"label": "Picture", "output-width": 100, "output-height": 100, "progress": 40}, "slots": {}}
+            ]
+        },
+        {
+            "name": "avatar-upload",
+            "summary": "The control that changes the picture of a person: the current picture, or the initials, with the control that takes a new picture and crops it, and a button that takes the current picture away.",
+            "status": "draft",
+            "props": [
+                {"name": "name", "type": "string", "required": true, "description": "The name of the person. The initials come from its first and its last word, and it is the accessible name of the current picture."},
+                {"name": "src", "type": "url", "description": "The address of the current picture. Left out, the initials are shown."},
+                {"name": "srcset", "type": "string", "description": "The pictures of other widths, as the platform names them, for the sharper screens."},
+                {"name": "output-width", "type": "integer", "required": true, "description": "The width in pixels of the file that the crop makes, as for the image crop."},
+                {"name": "output-height", "type": "integer", "required": true, "description": "The height in pixels of the file that the crop makes, as for the image crop."},
+                {"name": "accept", "type": "string", "default": "image/jpeg,image/png,image/webp,image/gif", "description": "The kinds of file that can be chosen, as for the image crop."},
+                {"name": "max-size", "type": "integer", "description": "The most bytes that the chosen picture may have, as for the image crop."},
+                {"name": "error", "type": "string", "description": "The message that says why the file is refused, when the host is the one that refuses it. It is shown by the crop and marks the control as invalid."},
+                {"name": "progress", "type": "integer", "description": "How far the sending of the file that was made has come, from 0 to 100, as for the image crop. While it is below 100 the control is loading and the buttons of the crop and the button that removes cannot be used."},
+                {"name": "removable", "type": "boolean", "default": false, "description": "The button that takes the current picture away is offered. The host sets it while there is a picture to take away."},
+                {"name": "disabled", "type": "boolean", "default": false, "description": "The control cannot be used."},
+                {"name": "class", "type": "class", "description": "Classes for the root, merged with its own. The author's classes win over them."},
+                {"name": "control-class", "type": "class", "description": "Classes for the file input that holds the file that the crop made, merged with its own. The author's classes win over them."},
+                {"name": "current-class", "type": "class", "description": "Classes for the element that holds the current picture, merged with its own. The author's classes win over them."},
+                {"name": "crop-class", "type": "class", "description": "Classes for the crop, merged with its own. The author's classes win over them."}
+            ],
+            "slots": [],
+            "attributes": {
+                "root": "data-studeo-avatar-upload",
+                "parts": [
+                    {"name": "data-studeo-avatar-upload-current", "description": "The element that holds the avatar of the current picture, or of the initials."},
+                    {"name": "data-studeo-avatar-upload-remove", "description": "The button that takes the current picture away. It is left out unless the control is removable. It sends the event studeo-avatar-upload-remove, which bubbles, and changes nothing by itself: the host takes the picture away."},
+                    {"name": "data-studeo-avatar-upload-control", "description": "The file input that holds the file that the crop made, which is the control of the crop. It carries the name and the attributes that the author writes on the component."}
+                ],
+                "states": ["data-studeo-invalid", "data-studeo-disabled", "data-studeo-loading"]
+            },
+            "attributesTarget": "data-studeo-avatar-upload-control",
+            "accessibility": {
+                "role": null,
+                "label": "associated-label",
+                "keyboard": [],
+                "aria": [
+                    {"attribute": "aria-valuenow", "when": "On the bar of the progress, with how far the sending has come, from 0 to 100. The bar has the role progressbar and a name from the words of the progress, and is shown while there is progress."}
+                ]
+            },
+            "script": {"need": "required", "reason": "The crop needs script to choose the part of the picture and to make the file, and the remove button announces its event by script, so the component cannot do its job without it. Without script only the file input that carries the name is shown."},
+            "tokens": [],
+            "composes": ["avatar", "image-crop", "button"],
+            "messages": ["avatar-upload.remove"],
+            "fixtures": [
+                {"name": "initials", "description": "A person with no picture: the initials are shown.", "props": {"name": "Ada Lovelace", "output-width": 100, "output-height": 100}, "slots": {}},
+                {"name": "default", "description": "A person with a picture that cannot be taken away.", "props": {"name": "Ada Lovelace", "src": "/avatars/ada.png", "output-width": 100, "output-height": 100}, "slots": {}},
+                {"name": "removable", "description": "A person with a picture that can be taken away.", "props": {"name": "Ada Lovelace", "src": "/avatars/ada.png", "output-width": 100, "output-height": 100, "removable": true}, "slots": {}},
+                {"name": "sending", "description": "A control whose file is being sent.", "props": {"name": "Ada Lovelace", "src": "/avatars/ada.png", "output-width": 100, "output-height": 100, "removable": true, "progress": 40}, "slots": {}},
+                {"name": "invalid", "description": "A control whose file was refused by the host.", "props": {"name": "Ada Lovelace", "output-width": 100, "output-height": 100, "error": "The picture is too large"}, "slots": {}},
+                {"name": "disabled", "description": "A control that cannot be used.", "props": {"name": "Ada Lovelace", "src": "/avatars/ada.png", "output-width": 100, "output-height": 100, "removable": true, "disabled": true}, "slots": {}}
+            ]
+        }
+    ]
+}
